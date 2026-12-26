@@ -4,258 +4,1045 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Happy Birthday Tanaa ❤️</title>
+<title>A Special Surprise for Tanya</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Dancing+Script:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{min-height:100vh;font-family:'Segoe UI',sans-serif;background:linear-gradient(135deg,#ffd6e7,#e6d6ff,#ffe5d1);color:#542b48;overflow-x:hidden;transition:background 1s}
-.page{display:none;min-height:100vh;width:100%;padding:65px 18px 30px;align-items:center;justify-content:center;flex-direction:column;text-align:center;animation:fadeIn .8s}
-.page.active{display:flex}
-@keyframes fadeIn{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
-h1{font-size:clamp(30px,6vw,48px);margin-bottom:20px;color:#a83270}
-h2{font-size:clamp(25px,5vw,36px);margin-bottom:18px}
-p{font-size:18px;line-height:1.7}
-button{border:0;padding:13px 28px;margin-top:22px;border-radius:30px;background:linear-gradient(135deg,#ff70a6,#c77dff);color:white;font-size:16px;font-weight:bold;cursor:pointer;box-shadow:0 6px 18px #a8327040;transition:transform .2s}
-button:hover{transform:translateY(-3px)}
-.panel{background:#ffffffb8;border:2px solid white;border-radius:24px;padding:24px;width:min(90%,520px);box-shadow:0 12px 35px #8d477c25;margin:15px auto}
-.december{background:linear-gradient(135deg,#ffe0ed,#f0ddff);border:2px dashed #e58ab6;border-radius:18px;padding:18px;margin:20px auto;width:min(90%,430px);font-size:20px;font-weight:bold;color:#a83270}
-.music-controls{position:fixed;top:14px;right:14px;z-index:1000;display:flex;gap:7px}
-.music-controls button{margin:0;padding:10px 13px;font-size:13px;background:#a83270e8}
-.gift-area{margin:25px auto;cursor:pointer;width:160px;height:150px;position:relative}
-.gift-box{width:130px;height:90px;background:#ff5c98;position:absolute;bottom:0;left:15px;border-radius:8px;box-shadow:0 8px 15px #a8327040}
-.gift-box:before{content:"";position:absolute;left:53px;height:100%;width:23px;background:#ffe6a8}
-.gift-lid{width:150px;height:25px;background:#e83e83;position:absolute;top:35px;left:5px;border-radius:7px;transform-origin:left bottom;transition:transform .8s}
-.gift-lid:after{content:"🎀";position:absolute;font-size:35px;left:55px;top:-28px}
-.gift-area.opened .gift-lid{transform:rotate(-35deg) translateY(-25px)}
-.cat-gif{width:min(240px,65vw);max-height:250px;object-fit:contain;border-radius:20px;margin-bottom:20px;animation:float 2.5s ease-in-out infinite}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
-.sticker{font-size:90px;margin-bottom:18px;animation:bounce 1.5s infinite}
-@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}
-body.lights-off{background:#101426}
-body.lights-off #page5 h2,body.lights-off #page5 p,body.lights-off #page6 h1,body.lights-off #page6 p,body.lights-off #page7 h1,body.lights-off #page7 p{color:white!important}
-body.lights-off #page5 .panel,body.lights-off #page6 .panel,body.lights-off #page7 .panel{background:#ffffff12;border-color:#ffffff30}
-.balloon{position:fixed;bottom:-130px;width:45px;height:58px;border-radius:50%;z-index:5;animation:flyUp 5s linear forwards;pointer-events:none}
-.balloon:after{content:"";position:absolute;width:2px;height:55px;background:#ffffffaa;left:50%;top:55px}
-@keyframes flyUp{0%{transform:translateY(0) rotate(0)}100%{transform:translateY(-125vh) rotate(20deg)}}
-#page8{position:relative;overflow:hidden;background:linear-gradient(135deg,#ffd6e7,#e6d6ff)}
-.curtain{position:fixed;z-index:20;top:0;bottom:0;width:50%;background:linear-gradient(90deg,#a83270,#e85d9e,#a83270);transition:transform 2s;pointer-events:none}
-.curtain.left{left:0}.curtain.right{right:0}
-.curtain.open.left{transform:translateX(-105%)}.curtain.open.right{transform:translateX(105%)}
-.final-card{width:min(92%,600px);background:linear-gradient(145deg,#fffaf4,#ffeaf1);border:5px double #e6a0b8;border-radius:25px;padding:30px 25px;box-shadow:0 15px 45px #7b315044;position:relative;z-index:2;margin:20px auto}
-.final-card h2{color:#3e2723!important;font-size:clamp(25px,5vw,34px);margin-bottom:22px}
-.message{color:#613b42;font-size:16px;line-height:1.75;text-align:center;max-width:500px;margin:0 auto}
-.message p{font-size:inherit;line-height:inherit;margin:0 0 15px}
-.message p:last-child{margin-bottom:0}
-.message .short-line{font-family:Georgia,serif;font-style:italic;color:#9b4770;font-size:17px;margin:20px 0}
-.message-divider{width:54px;height:2px;border:0;border-radius:5px;background:#e6a0b8;margin:19px auto}
-.signature{text-align:right;font-family:cursive;font-size:13px;color:#a83270;margin-top:18px}
-.heart{color:#ed5a91;font-size:23px;margin:10px}
-@media(max-width:500px){.page{padding:65px 14px 25px}.final-card{padding:25px 17px}.message{font-size:14px;line-height:1.7}.message p{margin-bottom:13px}.message .short-line{font-size:16px;margin:17px 0}.music-controls{top:8px;right:8px}.music-controls button{font-size:11px;padding:8px 10px}}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #fff0e9;
+    font-family: 'Lora', serif;
+    overflow: hidden;
+    color: #563c32;
+}
+
+.page {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.page.active {
+    display: flex;
+}
+
+/* START PAGE */
+
+#startPage {
+    background: linear-gradient(135deg, #fff0e9, #f8d9d1);
+    flex-direction: column;
+    gap: 25px;
+}
+
+.start-title {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(38px, 7vw, 65px);
+    color: #824d45;
+}
+
+.start-subtitle {
+    font-size: 15px;
+    letter-spacing: 2px;
+    color: #9b6b60;
+}
+
+.start-btn {
+    border: none;
+    background: #9d5d55;
+    color: white;
+    padding: 14px 35px;
+    border-radius: 30px;
+    font-family: 'Lora', serif;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.start-btn:hover {
+    background: #75433d;
+    transform: scale(1.05);
+}
+
+/* LOADING PAGE */
+
+#loadingPage {
+    background: linear-gradient(135deg, #fff0e9, #f9d8d1);
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cat-gif {
+    width: 180px;
+    max-width: 55%;
+    border-radius: 15px;
+}
+
+.loading-text {
+    font-family: 'Dancing Script', cursive;
+    font-size: 32px;
+    color: #87554c;
+}
+
+.loading-dots {
+    font-size: 25px;
+    letter-spacing: 5px;
+    animation: dots 1s infinite;
+}
+
+@keyframes dots {
+    50% { opacity: 0.3; }
+}
+
+/* INTRO PAGE */
+
+#introPage {
+    background: linear-gradient(140deg, #fbe2d8, #fff4ed);
+    flex-direction: column;
+    gap: 22px;
+}
+
+.intro-heading {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(35px, 7vw, 65px);
+    color: #8e514a;
+    animation: fadeUp 2s ease;
+}
+
+.intro-sub {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    color: #9b6b60;
+    letter-spacing: 2px;
+}
+
+.intro-heart {
+    font-size: 45px;
+    animation: pulse 1.5s infinite;
+}
+
+/* BIRTHDAY TITLE PAGE */
+
+#birthdayPage {
+    background: #8f3037;
+    color: #fff1e9;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.december-title {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(30px, 6vw, 60px);
+    letter-spacing: 2px;
+}
+
+.happy-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 7vw, 72px);
+    letter-spacing: 4px;
+    font-weight: 600;
+}
+
+.name-title {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(50px, 10vw, 95px);
+    color: #ffd6c8;
+}
+
+.date-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    letter-spacing: 7px;
+}
+
+.decorative-line {
+    width: 150px;
+    height: 1px;
+    background: #f5c4b4;
+    margin: 5px auto;
+}
+
+/* TREE PAGE */
+
+#treePage {
+    background: radial-gradient(circle, #fff0e9, #f3d2c7);
+}
+
+#treeCanvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* TREE MESSAGE CARD */
+
+.tree-message {
+    position: absolute;
+    left: 5%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 36%;
+    max-width: 380px;
+    padding: 22px 18px;
+    z-index: 2;
+
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(22px, 3vw, 36px);
+    line-height: 1.5;
+    color: #75433d;
+    text-align: center;
+
+    background: rgba(255, 250, 245, 0.82);
+    border: 1px solid rgba(150, 86, 78, 0.25);
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(90, 48, 40, 0.13);
+
+    animation: fadeUp 2s ease;
+}
+
+/* MEMORIES PAGE */
+
+#memoriesPage {
+    background: linear-gradient(140deg, #fff0e9, #f5d7cf);
+    flex-direction: column;
+    padding: 20px;
+    gap: 18px;
+}
+
+.memories-heading {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(30px, 5vw, 48px);
+    color: #824d45;
+    flex-shrink: 0;
+}
+
+.memory-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(10px, 2vw, 22px);
+    width: 100%;
+    max-width: 900px;
+    height: min(65vh, 480px);
+}
+
+.memory-card {
+    flex: 1;
+    min-width: 0;
+    max-width: 270px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    animation: fadeUp 1.5s ease;
+}
+
+.memory-card img {
+    width: 100%;
+    height: 78%;
+    min-height: 0;
+    object-fit: contain;
+    border: 6px solid #fffaf5;
+    border-radius: 5px;
+    background: #fffaf5;
+    box-shadow: 0 8px 20px rgba(90, 48, 40, 0.15);
+}
+
+.memory-caption {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(15px, 2vw, 22px);
+    color: #75433d;
+    line-height: 1.35;
+    min-height: 2.7em;
+}
+
+/* FINAL PAGE */
+
+#finalPage {
+    background: linear-gradient(135deg, #fff0e9, #f5d9d0);
+    padding: 18px;
+}
+
+.final-layout {
+    width: 100%;
+    max-width: 950px;
+    height: 90%;
+    max-height: 650px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(15px, 3vw, 35px);
+    margin: auto;
+}
+
+.final-left {
+    flex: 1.15;
+    min-width: 0;
+    max-height: 100%;
+    text-align: center;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.final-heading {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(13px, 2.5vw, 30px);
+    color: #633b30;
+    margin-bottom: 12px;
+    line-height: 1.1;
+    white-space: nowrap;
+    letter-spacing: 0;
+    flex-shrink: 0;
+}
+
+/* FINAL MESSAGE CARD */
+
+#finalMessage {
+    width: 100%;
+    max-width: 440px;
+    margin: 0 auto;
+    padding: 17px 15px;
+
+    font-family: 'Lora', serif;
+    font-size: clamp(11px, 1.15vw, 14px);
+    line-height: 1.5;
+    color: #75574e;
+    text-align: center;
+
+    background: rgba(255, 250, 245, 0.85);
+    border: 1px solid rgba(150, 86, 78, 0.25);
+    border-radius: 12px;
+    box-shadow: 0 7px 20px rgba(90, 48, 40, 0.12);
+}
+
+#finalMessage p {
+    margin-bottom: 9px;
+}
+
+#finalMessage p:last-child {
+    margin-bottom: 0;
+}
+
+#finalMessage .letter-signoff {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(18px, 2vw, 24px);
+    color: #914d48;
+    line-height: 1.35;
+    margin-top: 12px;
+}
+
+.final-photo {
+    flex: 0.85;
+    min-width: 0;
+    height: 100%;
+    max-height: 540px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.final-photo img {
+    width: 100%;
+    height: 100%;
+    max-height: 540px;
+    object-fit: contain;
+    object-position: center;
+    border: 8px solid #fffaf5;
+    border-radius: 5px;
+    background: #fffaf5;
+    box-shadow: 0 10px 25px rgba(90, 48, 40, 0.17);
+}
+
+.final-date {
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    letter-spacing: 4px;
+    color: #95645b;
+    margin-top: 9px;
+}
+
+.final-signature {
+    font-family: 'Dancing Script', cursive;
+    font-size: 20px;
+    color: #914d48;
+    margin-top: 6px;
+}
+
+/* CENTRE NEXT BUTTON */
+
+.next-btn {
+    position: absolute;
+    bottom: 18px;
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    z-index: 10;
+    background: #96564e;
+    border: none;
+    color: white;
+    padding: 11px 25px;
+    border-radius: 25px;
+    font-family: 'Lora', serif;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.next-btn:hover {
+    background: #713d37;
+    transform: translate(-50%, -3px);
+}
+
+/* ANIMATIONS */
+
+@keyframes pulse {
+    50% { transform: scale(1.15); }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* SMALLER SCREENS */
+
+@media (max-width: 700px) {
+
+    .page {
+        padding: 10px;
+    }
+
+    .tree-message {
+        left: 3%;
+        top: 48%;
+        width: 43%;
+        padding: 14px 9px;
+        font-size: clamp(16px, 3.8vw, 23px);
+        line-height: 1.4;
+    }
+
+    #memoriesPage {
+        padding: 12px 8px;
+        gap: 14px;
+    }
+
+    .memories-heading {
+        font-size: clamp(27px, 6vw, 38px);
+    }
+
+    .memory-container {
+        height: 60vh;
+        gap: 7px;
+    }
+
+    .memory-card {
+        gap: 7px;
+    }
+
+    .memory-card img {
+        height: 72%;
+        border-width: 4px;
+    }
+
+    .memory-caption {
+        font-size: clamp(12px, 3.3vw, 16px);
+        line-height: 1.3;
+    }
+
+    #finalPage {
+        padding: 8px;
+    }
+
+    .final-layout {
+        width: 100%;
+        height: 86%;
+        gap: 7px;
+    }
+
+    .final-left {
+        flex: 1.15;
+        padding: 3px;
+    }
+
+    .final-heading {
+        font-size: clamp(13px, 2.5vw, 22px);
+        margin-bottom: 9px;
+    }
+
+    #finalMessage {
+        padding: 11px 8px;
+        font-size: clamp(9px, 2.4vw, 12px);
+        line-height: 1.4;
+    }
+
+    #finalMessage p {
+        margin-bottom: 7px;
+    }
+
+    #finalMessage .letter-signoff {
+        font-size: clamp(15px, 3.8vw, 20px);
+        margin-top: 8px;
+    }
+
+    .final-photo {
+        flex: 0.85;
+        height: 100%;
+    }
+
+    .final-photo img {
+        height: 100%;
+        border-width: 5px;
+    }
+
+    .final-date {
+        font-size: 10px;
+        letter-spacing: 3px;
+        margin-top: 6px;
+    }
+
+    .final-signature {
+        font-size: 16px;
+        margin-top: 4px;
+    }
+
+    .next-btn {
+        bottom: 8px;
+        left: 50%;
+        right: auto;
+        padding: 8px 18px;
+        font-size: 11px;
+    }
+}
+
+/* VERY SMALL PHONES */
+
+@media (max-width: 400px) {
+
+    #memoriesPage {
+        gap: 10px;
+    }
+
+    .memory-container {
+        height: 54vh;
+        gap: 5px;
+    }
+
+    .memory-card img {
+        border-width: 3px;
+    }
+
+    .memory-caption {
+        font-size: 11px;
+    }
+
+    .final-layout {
+        height: 84%;
+        gap: 4px;
+    }
+
+    .final-heading {
+        font-size: 12px;
+    }
+
+    #finalMessage {
+        padding: 8px 6px;
+        font-size: 8.5px;
+        line-height: 1.35;
+    }
+
+    #finalMessage p {
+        margin-bottom: 5px;
+    }
+
+    #finalMessage .letter-signoff {
+        font-size: 14px;
+    }
+
+    .final-photo img {
+        border-width: 4px;
+    }
+}
+
+/* SHORT SCREENS */
+
+@media (max-height: 650px) {
+
+    #memoriesPage {
+        gap: 8px;
+    }
+
+    .memory-container {
+        height: 58vh;
+    }
+
+    .final-layout {
+        height: 84%;
+    }
+
+    .final-heading {
+        margin-bottom: 6px;
+    }
+
+    #finalMessage {
+        line-height: 1.3;
+    }
+
+    #finalMessage p {
+        margin-bottom: 5px;
+    }
+
+    #finalMessage .letter-signoff {
+        margin-top: 6px;
+    }
+}
 </style>
 </head>
+
 <body>
 
-<audio id="bgMusic" src="birthday-song.mp3" loop preload="auto"></audio>
+<!-- START PAGE -->
 
-<div class="music-controls">
-  <button id="musicButton" onclick="toggleMusic()">♫ Play Song</button>
-  <button id="muteButton" onclick="toggleMute()">🔊</button>
-</div>
-
-<section class="page active" id="page1">
-  <h1>HAPPY BIRTHDAY, TANAA ❤️</h1>
-  <div class="december">A SPECIAL DECEMBER FOR UHH!</div>
-  <div class="panel"><p>A little surprise is waiting for you...</p></div>
-  <div class="gift-area" id="gift" onclick="openGift()">
-    <div class="gift-lid"></div>
-    <div class="gift-box"></div>
-  </div>
-  <p id="giftInstruction">Tap the gift box 🎁</p>
-  <button id="openGiftButton" style="display:none" onclick="goToPage(2)">OPEN</button>
+<section class="page active" id="startPage">
+    <h1 class="start-title">A Special Surprise for Tanya</h1>
+    <p class="start-subtitle">A LITTLE SOMETHING MADE WITH LOVE</p>
+    <button class="start-btn" onclick="startSurprise()">Open Your Surprise</button>
 </section>
 
-<section class="page" id="page2">
-  <div class="panel">
-    <div style="font-size:75px">🎁</div>
-    <h2>It's Your Special Day</h2>
-    <p>Today is all about you, Tanaa! ❤️</p>
-  </div>
-  <button onclick="goToPage(3)">NEXT</button>
+<!-- LOADING PAGE -->
+
+<section class="page" id="loadingPage">
+    <img class="cat-gif" src="assets/Kawaii%20Cat%20Animation%20Frames.gif" alt="Cute animated cat">
+    <h2 class="loading-text">Loading your birthday surprise....</h2>
+    <div class="loading-dots">•••</div>
+    <button class="next-btn" onclick="nextPage()">Next →</button>
 </section>
 
-<section class="page" id="page3">
-  <img class="cat-gif" src="Kawaii Cat Animation Frames.gif" alt="Cute animated cat" onerror="this.style.display='none';document.getElementById('catFallback').style.display='block';">
-  <div id="catFallback" style="display:none;font-size:80px">🐱</div>
-  <h2>Have a look at Madam Jii</h2>
-  <button onclick="goToPage(4)">NEXT</button>
+<!-- INTRO PAGE -->
+
+<section class="page" id="introPage">
+    <div class="intro-heart">♡</div>
+    <h1 class="intro-heading">My girl was born<br>16 year ago today!</h1>
+    <p class="intro-sub">A DAY THAT MADE THE WORLD MORE BEAUTIFUL</p>
+    <button class="next-btn" onclick="nextPage()">Next →</button>
 </section>
 
-<section class="page" id="page4">
-  <div class="sticker">🎁💝</div>
-  <h2>Ready for your suprise?</h2>
-  <p>Something special is waiting...</p>
-  <button onclick="goToPage(5)">Let's Go</button>
+<!-- BIRTHDAY TITLE PAGE -->
+
+<section class="page" id="birthdayPage">
+    <h2 class="december-title">A SPECIAL DECEMBER FOR UHH!</h2>
+    <div class="decorative-line"></div>
+    <h1 class="happy-title">HAPPIEST<br>BIRTHDAY</h1>
+    <h2 class="name-title">Tanyaaa</h2>
+    <div class="decorative-line"></div>
+    <p class="date-title">30 / 12</p>
+    <button class="next-btn" onclick="nextPage()">Next →</button>
 </section>
 
-<section class="page" id="page5">
-  <div class="panel">
-    <div style="font-size:70px">💡</div>
-    <h2>Turn Off Light</h2>
-    <p>Let's make this moment a little more magical.</p>
-    <button id="lightButton" onclick="turnOffLights()">TURN OFF LIGHT</button>
-    <button id="lightNext" style="display:none" onclick="goToPage(6)">NEXT</button>
-  </div>
-</section>
+<!-- HEART TREE PAGE -->
 
-<section class="page" id="page6">
-  <h1>Let the colors fly!</h1>
-  <p>Let's fill the sky with happiness! 🎈</p>
-  <button id="balloonButton" onclick="launchBalloons()">PLAY BALLOON</button>
-  <button id="balloonNext" style="display:none" onclick="goToPage(7)">NEXT</button>
-</section>
+<section class="page" id="treePage">
+    <canvas id="treeCanvas"></canvas>
 
-<section class="page" id="page7">
-  <div class="panel">
-    <div style="font-size:65px">💌</div>
-    <h1>Almost there...</h1>
-    <p>One last surprise is waiting for you.</p>
-    <button onclick="revealFinal()">SHOW THE MESSAGE</button>
-  </div>
-</section>
-
-<section class="page" id="page8">
-  <div class="curtain left" id="leftCurtain"></div>
-  <div class="curtain right" id="rightCurtain"></div>
-
-  <div class="final-card">
-    <div class="heart">♡ ♡ ♡</div>
-    <h2>HAPPIEST BIRTHDAY TANYAA</h2>
-
-    <div class="message">
-      <p>
-        The girl who never judged me, the girl who was by my side through
-        my ups and downs, the girl who took the time to understand me
-        even when she was struggling herself, the girl who never fails
-        to make me smile when I'm down. My other half, and my soulmate.
-      </p>
-
-      <hr class="message-divider">
-
-      <p>
-        I'm so glad that I met her in a generation full of fake people,
-        but she showed me what a real friend is. She made me see the sun
-        when I only saw the rain. She deserves nothing but happiness
-        and goodness.
-      </p>
-
-      <p class="short-line">
-        I love her to the moon and back. ♡
-      </p>
-
-      <p>
-        I'm so happy to be able to call her my best friend
-        in this whole world.
-      </p>
+    <div class="tree-message">
+        As long as I exist,<br>
+        your birthday will<br>
+        never be just an<br>
+        ordinary day..!!
     </div>
 
-    <div class="signature">~ From Samyaaa !!</div>
-    <div class="heart">♡ ♡ ♡</div>
-  </div>
+    <button class="next-btn" onclick="nextPage()">Next →</button>
 </section>
 
+<!-- THREE MEMORIES PAGE -->
+
+<section class="page" id="memoriesPage">
+    <h1 class="memories-heading">A Few Pieces of My Happiness</h1>
+
+    <div class="memory-container">
+
+        <div class="memory-card">
+            <img src="assets/bestiee.jpeg" alt="Tanya memory one">
+            <p class="memory-caption">
+                In my colourless life,<br>
+                She's the actual colour &lt;3 🤍
+            </p>
+        </div>
+
+        <div class="memory-card">
+            <img src="assets/bestieejp.jpeg" alt="Tanya memory two">
+            <p class="memory-caption">
+                She came into my life<br>
+                like an angel 💫
+            </p>
+        </div>
+
+        <div class="memory-card">
+            <img src="assets/bestiee.jpg.jpeg" alt="Tanya memory three">
+            <p class="memory-caption">
+                You're the most beautiful<br>
+                Chapter in my lyf! 😭
+            </p>
+        </div>
+
+    </div>
+
+    <button class="next-btn" onclick="nextPage()">Next →</button>
+</section>
+
+<!-- FINAL PAGE -->
+
+<section class="page" id="finalPage">
+
+    <div class="final-layout">
+
+        <div class="final-left">
+
+            <h1 class="final-heading">HAPPIEST BIRTHDAY TANYA</h1>
+
+            <div id="finalMessage">
+
+                <p>
+                    Happiest Birthday to the most<br>
+                    special person in my life!
+                </p>
+
+                <p>
+                    On your special day, I just<br>
+                    want you to know how much<br>
+                    you mean to me.
+                </p>
+
+                <p>
+                    You bring light, laughter, and<br>
+                    so much love wherever you go.
+                </p>
+
+                <p>
+                    May your day be filled with all<br>
+                    the happiness you deserve, and<br>
+                    may this year bring you<br>
+                    endless success, peace, and joy.
+                </p>
+
+                <p>
+                    Always stay the amazing<br>
+                    person you are - the world is<br>
+                    better with you in it...
+                </p>
+
+                <p class="letter-signoff">
+                    With lots of love ♡
+                </p>
+
+            </div>
+
+            <p class="final-date">30 / 12</p>
+            <p class="final-signature">From Samyaaa !!</p>
+
+        </div>
+
+        <div class="final-photo">
+            <img src="assets/bestie.jpg.jpeg" alt="Tanya">
+        </div>
+
+    </div>
+
+    <button class="next-btn" onclick="finishSurprise()">Finish</button>
+
+</section>
+
+<!-- MUSIC -->
+
+<audio id="birthdayMusic" loop>
+    <source src="assets/inaam.mp3.mp3" type="audio/mpeg">
+</audio>
+
 <script>
-const bgMusic=document.getElementById("bgMusic");
-let musicStarted=false;
 
-function startMusic(){
-  if(musicStarted && !bgMusic.paused) return;
+const pages = [
+    "startPage",
+    "loadingPage",
+    "introPage",
+    "birthdayPage",
+    "treePage",
+    "memoriesPage",
+    "finalPage"
+];
 
-  bgMusic.play().then(()=>{
-    musicStarted=true;
-    document.getElementById("musicButton").textContent="♫ Pause Song";
-  }).catch(()=>{
-    document.getElementById("musicButton").textContent="♫ Play Song";
-  });
+let currentPage = 0;
+let musicStarted = false;
+
+function showPage(index) {
+
+    document.querySelectorAll(".page").forEach(page => {
+        page.classList.remove("active");
+    });
+
+    document.getElementById(pages[index]).classList.add("active");
+
+    currentPage = index;
+
+    if (index === 4) {
+        startTreeAnimation();
+    }
 }
 
-function toggleMusic(){
-  if(bgMusic.paused){
-    startMusic();
-  }else{
-    bgMusic.pause();
-    document.getElementById("musicButton").textContent="♫ Play Song";
-  }
+/* START SURPRISE */
+
+function startSurprise() {
+
+    const music = document.getElementById("birthdayMusic");
+
+    if (!musicStarted) {
+        music.volume = 0.65;
+        music.play().catch(() => {});
+        musicStarted = true;
+    }
+
+    // Directly open loading page. No countdown.
+    showPage(1);
 }
 
-function toggleMute(){
-  bgMusic.muted=!bgMusic.muted;
-  document.getElementById("muteButton").textContent=bgMusic.muted?"🔇":"🔊";
+/* MANUAL PAGE CHANGE */
+
+function nextPage() {
+
+    if (currentPage < pages.length - 1) {
+        showPage(currentPage + 1);
+    }
 }
 
-function goToPage(number){
-  document.querySelectorAll(".page").forEach(page=>page.classList.remove("active"));
-  document.getElementById("page"+number).classList.add("active");
-  window.scrollTo(0,0);
+/* FINISH */
+
+function finishSurprise() {
+
+    const music = document.getElementById("birthdayMusic");
+
+    music.pause();
+
+    const button = document.querySelector("#finalPage .next-btn");
+    button.innerText = "Thank You ❤️";
+    button.disabled = true;
+    button.style.opacity = "0.8";
 }
 
-function openGift(){
-  document.getElementById("gift").classList.add("opened");
-  document.getElementById("giftInstruction").textContent="Your surprise is ready! ❤️";
-  document.getElementById("openGiftButton").style.display="inline-block";
-  startMusic();
+/* HEART TREE ANIMATION */
+
+let treeAnimationStarted = false;
+
+function startTreeAnimation() {
+
+    if (treeAnimationStarted) return;
+
+    treeAnimationStarted = true;
+
+    const canvas = document.getElementById("treeCanvas");
+    const ctx = canvas.getContext("2d");
+
+    let width;
+    let height;
+    let particles = [];
+    let lights = [];
+
+    function resizeCanvas() {
+
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+
+        createTree();
+    }
+
+    function createTree() {
+
+        particles = [];
+        lights = [];
+
+        const centerX = width * 0.70;
+        const baseY = height * 0.88;
+
+        function branch(x, y, angle, length, depth) {
+
+            if (depth === 0 || length < 5) return;
+
+            const endX = x + Math.cos(angle) * length;
+            const endY = y + Math.sin(angle) * length;
+
+            ctx.beginPath();
+            ctx.moveTo(x, y);
+            ctx.lineTo(endX, endY);
+            ctx.strokeStyle = "#754d3c";
+            ctx.lineWidth = depth * 1.15;
+            ctx.lineCap = "round";
+            ctx.stroke();
+
+            if (depth <= 3) {
+
+                const heartCount = 2 + Math.floor(Math.random() * 3);
+
+                for (let i = 0; i < heartCount; i++) {
+
+                    const t = Math.random();
+
+                    particles.push({
+                        x: x + (endX - x) * t,
+                        y: y + (endY - y) * t,
+                        size: 5 + Math.random() * 7,
+                        phase: Math.random() * Math.PI * 2,
+                        color: ["#b85d65", "#d8797d", "#eaa0a0", "#f0b7ae"][Math.floor(Math.random() * 4)]
+                    });
+                }
+            }
+
+            const spread = 0.55 + Math.random() * 0.15;
+
+            branch(endX, endY, angle - spread, length * 0.73, depth - 1);
+            branch(endX, endY, angle + spread, length * 0.73, depth - 1);
+        }
+
+        branch(centerX, baseY, -Math.PI / 2, height * 0.23, 9);
+
+        for (let i = 0; i < 45; i++) {
+
+            lights.push({
+                x: centerX + (Math.random() - 0.5) * width * 0.4,
+                y: height * 0.2 + Math.random() * height * 0.55,
+                size: 1 + Math.random() * 2,
+                phase: Math.random() * Math.PI * 2
+            });
+        }
+    }
+
+    function drawHeart(x, y, size, color, opacity) {
+
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.scale(size / 18, size / 18);
+        ctx.globalAlpha = opacity;
+        ctx.fillStyle = color;
+
+        ctx.beginPath();
+        ctx.moveTo(0, 6);
+        ctx.bezierCurveTo(-18, -7, -12, -17, 0, -8);
+        ctx.bezierCurveTo(12, -17, 18, -7, 0, 6);
+        ctx.fill();
+
+        ctx.restore();
+    }
+
+    let time = 0;
+
+    function animate() {
+
+        if (!document.getElementById("treePage").classList.contains("active")) {
+            requestAnimationFrame(animate);
+            return;
+        }
+
+        time += 0.025;
+
+        ctx.clearRect(0, 0, width, height);
+
+        const centerX = width * 0.70;
+        const baseY = height * 0.88;
+
+        const glow = ctx.createRadialGradient(
+            centerX, height * 0.48, 10,
+            centerX, height * 0.48, height * 0.5
+        );
+
+        glow.addColorStop(0, "rgba(255, 210, 190, 0.45)");
+        glow.addColorStop(1, "rgba(255, 240, 230, 0)");
+
+        ctx.fillStyle = glow;
+        ctx.fillRect(0, 0, width, height);
+
+        ctx.save();
+
+        const sway = Math.sin(time) * 2;
+        ctx.translate(sway, 0);
+
+        function drawBranch(x, y, angle, length, depth) {
+
+            if (depth === 0 || length < 5) return;
+
+            const endX = x + Math.cos(angle) * length;
+            const endY = y + Math.sin(angle) * length;
+
+            ctx.beginPath();
+            ctx.moveTo(x, y);
+            ctx.lineTo(endX, endY);
+
+            ctx.strokeStyle = "#79513e";
+            ctx.lineWidth = depth * 1.15;
+            ctx.lineCap = "round";
+            ctx.stroke();
+
+            const spread = 0.6;
+
+            drawBranch(endX, endY, angle - spread, length * 0.73, depth - 1);
+            drawBranch(endX, endY, angle + spread, length * 0.73, depth - 1);
+        }
+
+        drawBranch(centerX, baseY, -Math.PI / 2, height * 0.23, 9);
+
+        ctx.restore();
+
+        particles.forEach(p => {
+
+            const pulse = 0.8 + Math.sin(time * 2 + p.phase) * 0.18;
+
+            drawHeart(
+                p.x + Math.sin(time + p.phase) * 1.5,
+                p.y,
+                p.size * pulse,
+                p.color,
+                0.85
+            );
+        });
+
+        lights.forEach(light => {
+
+            const opacity = 0.3 + (Math.sin(time * 2 + light.phase) + 1) * 0.3;
+
+            ctx.beginPath();
+            ctx.arc(light.x, light.y, light.size, 0, Math.PI * 2);
+            ctx.fillStyle = `rgba(255, 255, 255, ${opacity})`;
+            ctx.fill();
+        });
+
+        requestAnimationFrame(animate);
+    }
+
+    resizeCanvas();
+    window.addEventListener("resize", resizeCanvas);
+    animate();
 }
 
-function turnOffLights(){
-  document.body.classList.add("lights-off");
-  document.getElementById("lightButton").style.display="none";
-  document.getElementById("lightNext").style.display="inline-block";
-}
-
-function launchBalloons(){
-  const colors=["#ff5c98","#a78bfa","#66c7ff","#ffd166","#7bdcb5","#ff8fab"];
-
-  for(let i=0;i<35;i++){
-    setTimeout(()=>{
-      const balloon=document.createElement("div");
-      balloon.className="balloon";
-      balloon.style.left=Math.random()*95+"vw";
-      balloon.style.background=colors[Math.floor(Math.random()*colors.length)];
-      balloon.style.animationDuration=(4+Math.random()*3)+"s";
-      document.body.appendChild(balloon);
-      setTimeout(()=>balloon.remove(),8000);
-    },i*120);
-  }
-
-  document.getElementById("balloonButton").style.display="none";
-
-  setTimeout(()=>{
-    document.getElementById("balloonNext").style.display="inline-block";
-  },3500);
-}
-
-function revealFinal(){
-  goToPage(8);
-
-  setTimeout(()=>{
-    document.getElementById("leftCurtain").classList.add("open");
-    document.getElementById("rightCurtain").classList.add("open");
-  },300);
-
-  startMusic();
-}
-
-document.addEventListener("pointerdown",()=>startMusic(),{once:true});
-
-bgMusic.addEventListener("error",()=>{
-  alert("Song file nahi mil rahi. Check karo ki birthday-song.mp3 aur index.html same folder mein hain.");
-});
-
-bgMusic.addEventListener("play",()=>{
-  document.getElementById("musicButton").textContent="♫ Pause Song";
-});
-
-bgMusic.addEventListener("pause",()=>{
-  document.getElementById("musicButton").textContent="♫ Play Song";
-});
 </script>
 
 </body>
