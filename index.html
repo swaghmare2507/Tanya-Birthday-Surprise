@@ -198,18 +198,15 @@ body {
     max-width: 380px;
     padding: 22px 18px;
     z-index: 2;
-
     font-family: 'Dancing Script', cursive;
     font-size: clamp(22px, 3vw, 36px);
     line-height: 1.5;
     color: #75433d;
     text-align: center;
-
     background: rgba(255, 250, 245, 0.82);
     border: 1px solid rgba(150, 86, 78, 0.25);
     border-radius: 15px;
     box-shadow: 0 8px 25px rgba(90, 48, 40, 0.13);
-
     animation: fadeUp 2s ease;
 }
 
@@ -320,13 +317,11 @@ body {
     max-width: 440px;
     margin: 0 auto;
     padding: 17px 15px;
-
     font-family: 'Lora', serif;
     font-size: clamp(11px, 1.15vw, 14px);
     line-height: 1.5;
     color: #75574e;
     text-align: center;
-
     background: rgba(255, 250, 245, 0.85);
     border: 1px solid rgba(150, 86, 78, 0.25);
     border-radius: 12px;
@@ -636,7 +631,7 @@ body {
 <!-- LOADING PAGE -->
 
 <section class="page" id="loadingPage">
-    <img class="cat-gif" src="assets/Kawaii%20Cat%20Animation%20Frames.gif" alt="Cute animated cat">
+    <img class="cat-gif" src="Kawaii%20Cat%20Animation%20Frames.gif" alt="Cute animated cat">
     <h2 class="loading-text">Loading your birthday surprise....</h2>
     <div class="loading-dots">•••</div>
     <button class="next-btn" onclick="nextPage()">Next →</button>
@@ -686,7 +681,7 @@ body {
     <div class="memory-container">
 
         <div class="memory-card">
-            <img src="assets/bestiee.jpeg" alt="Tanya memory one">
+            <img src="bestiee.jpeg" alt="Tanya memory one">
             <p class="memory-caption">
                 In my colourless life,<br>
                 She's the actual colour &lt;3 🤍
@@ -694,7 +689,7 @@ body {
         </div>
 
         <div class="memory-card">
-            <img src="assets/bestieejp.jpeg" alt="Tanya memory two">
+            <img src="bestieejp.jpeg" alt="Tanya memory two">
             <p class="memory-caption">
                 She came into my life<br>
                 like an angel 💫
@@ -702,7 +697,7 @@ body {
         </div>
 
         <div class="memory-card">
-            <img src="assets/bestiee.jpg.jpeg" alt="Tanya memory three">
+            <img src="bestiee.jpg.jpeg" alt="Tanya memory three">
             <p class="memory-caption">
                 You're the most beautiful<br>
                 Chapter in my lyf! 😭
@@ -767,7 +762,7 @@ body {
         </div>
 
         <div class="final-photo">
-            <img src="assets/bestie.jpg.jpeg" alt="Tanya">
+            <img src="bestiee.jpg.jpeg" alt="Tanya">
         </div>
 
     </div>
@@ -779,7 +774,7 @@ body {
 <!-- MUSIC -->
 
 <audio id="birthdayMusic" loop>
-    <source src="assets/inaam.mp3.mp3" type="audio/mpeg">
+    <source src="inaam.mp3.mp3" type="audio/mpeg">
 </audio>
 
 <script>
@@ -824,7 +819,6 @@ function startSurprise() {
         musicStarted = true;
     }
 
-    // Directly open loading page. No countdown.
     showPage(1);
 }
 
