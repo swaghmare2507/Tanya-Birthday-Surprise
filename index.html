@@ -762,7 +762,8 @@ body {
         </div>
 
         <div class="final-photo">
-            <img src="bestiee.jpg.jpeg" alt="Tanya">
+            <!-- FINAL PHOTO: exact filename -->
+            <img src="bestie.jpgs.jpeg" alt="Tanya">
         </div>
 
     </div>
@@ -848,6 +849,7 @@ function finishSurprise() {
 /* HEART TREE ANIMATION */
 
 let treeAnimationStarted = false;
+let treeAnimationFrame = null;
 
 function startTreeAnimation() {
 
@@ -953,7 +955,7 @@ function startTreeAnimation() {
     function animate() {
 
         if (!document.getElementById("treePage").classList.contains("active")) {
-            requestAnimationFrame(animate);
+            treeAnimationFrame = null;
             return;
         }
 
@@ -1029,7 +1031,7 @@ function startTreeAnimation() {
             ctx.fill();
         });
 
-        requestAnimationFrame(animate);
+        treeAnimationFrame = requestAnimationFrame(animate);
     }
 
     resizeCanvas();
